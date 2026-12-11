@@ -1,3 +1,3 @@
 ## New image every day!
-### Todays theme: Whimsical Smol Wednesday
-![regex](images/smol/GICQj_WXoAASIE8.jpg)
+### Todays theme: Fridge cat Friday
+![regex](images/fridge-cat/werwerdfs.jpg)
