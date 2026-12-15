@@ -1,3 +1,3 @@
 ## New image every day!
-### Todays theme: Sunny sand Sunday
-![regex](images/sunny-sand/453691101_857761255736150_8327881643040780144_n.jpg)
+### Todays theme: Tiny hat Tuesday
+![regex](images/tiny-hat/e181be4200fe6a940f887e9880b2302a.jpg)
