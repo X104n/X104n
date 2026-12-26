@@ -1,3 +1,1 @@
-## New image every day!
-### Todays theme: Sink cat Saturday
-![regex](images/sink-cat/image3.jpg)
+![fridge cat](images/fridge-cat/image1.jpg)
